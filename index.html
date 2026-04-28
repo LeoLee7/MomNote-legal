@@ -1,98 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MomNote Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.7; }
-  h1 { font-size: 28px; margin-top: 32px; }
-  h2 { font-size: 18px; margin-top: 28px; color: #333; }
-  hr { margin: 48px 0; border: 0; border-top: 1px solid #ddd; }
-  p { margin: 12px 0; }
-  a { color: #007aff; text-decoration: none; }
-  .meta { color: #666; font-size: 14px; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MomNote / 宝个本 Privacy Policy</title>
+  <style>
+    :root {
+      --ink: #2d3748;
+      --muted: #718096;
+      --bg: #fffdfd;
+      --card: #ffffff;
+      --border: #f1e7ea;
+      --brand: #ee9cb1;
+      --accent: #fce7ec;
+      --accent-ink: #a24e6e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      margin: 0;
+      padding: 32px 20px 64px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      padding: 24px 0 32px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    h2 {
+      margin: 36px 0 12px;
+      font-size: 19px;
+      color: var(--ink);
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .summary {
+      background: var(--accent);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 24px 0 32px;
+    }
+    .summary p {
+      margin: 0;
+    }
+    .summary p + p {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    .summary strong { color: var(--accent-ink); }
+    .lang-divider {
+      margin: 56px 0 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .lang-divider::before,
+    .lang-divider::after {
+      content: "";
+      display: inline-block;
+      width: 60px;
+      height: 1px;
+      background: var(--border);
+      vertical-align: middle;
+      margin: 0 12px;
+    }
+    a { color: var(--accent-ink); }
+    .contact {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .contact a {
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 48px;
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
 
-<h1>Privacy Policy for MomNote</h1>
-<p class="meta"><strong>Last updated:</strong> April 28, 2026</p>
+    <header>
+      <h1>MomNote / 宝个本 Privacy Policy</h1>
+    </header>
 
-<p>MomNote (the App) is a baby-tracking diary app developed by Li Liu (we, us). Your privacy is important to us. This policy explains what information the App handles and how.</p>
+    <div class="summary">
+      <p><strong>MomNote does not collect, store, or transmit any of your data. We do not operate any server, and the app makes no connection to one.</strong> All records you create stay on your device, with optional sync through your own private iCloud account.</p>
+      <p><strong>"宝个本"（MomNote）不收集、不存储、也不传输任何您的数据。我们没有任何服务器，应用也不会向任何服务器发送数据。</strong>您创建的所有记录都保存在您的设备上，可选通过您自己的 iCloud 账户进行同步。</p>
+    </div>
 
-<h2>1. Information We Collect</h2>
-<p><strong>We do not collect any personal information.</strong> The App does not have user accounts, does not require sign-in, and does not transmit any data to our servers. We do not operate any backend server.</p>
+    <h2>1. An Offline-First App</h2>
+    <p>MomNote is an offline-first app. <strong>We do not operate any server, and the app does not communicate with one.</strong> You do not need an account or sign-in, and all core features work without any internet connection. The only optional network activity is Apple's iCloud sync between your own devices — provided by Apple, using your private Apple account, and fully under your control.</p>
 
-<h2>2. Data Stored on Your Device</h2>
-<p>The App stores the following data locally on your device using Apple's SwiftData framework:</p>
-<ul>
-  <li>Activity logs (feeding, sleep, diaper, growth, notes)</li>
-  <li>Optional notes and emotion tags you choose to add</li>
-  <li>Optional weight measurements</li>
-  <li>App preferences (sleep goal, language settings, onboarding state)</li>
-</ul>
-<p>This data never leaves your device unless you enable iCloud sync.</p>
+    <h2>2. Data We Collect</h2>
+    <p>None. We do not collect any personal information, usage analytics, crash reports, advertising identifiers, or device fingerprints.</p>
 
-<h2>3. iCloud Sync (Optional)</h2>
-<p>If you are signed into iCloud on your device, the App may sync your data through Apple's CloudKit service to your other Apple devices. This data is stored in <strong>your own iCloud account</strong>, encrypted by Apple, and is <strong>not accessible to us</strong>. We do not have any servers or databases that receive your data.</p>
-<p>You can disable iCloud sync at any time in your device's iCloud settings.</p>
+    <h2>3. Where Your Data Lives</h2>
+    <p>Every record you enter into MomNote (sleep, feeding, diaper, notes, weight, and so on) is stored in places fully controlled by you:</p>
+    <ol>
+      <li><strong>Locally</strong> on your device, inside the app's private sandbox managed by iOS.</li>
+      <li><strong>Optionally in your private iCloud database</strong>, if you have iCloud enabled. This sync is provided by Apple's CloudKit. Your data travels directly between your device and Apple's servers. We do not see, receive, or process this data at any point.</li>
+    </ol>
 
-<h2>4. Analytics and Tracking</h2>
-<p>The App contains <strong>no analytics SDKs, no advertising, no tracking, no third-party services</strong>. We do not know how many people use the App or what they do in it, except through aggregate App Store statistics provided by Apple.</p>
+    <h2>4. Third-Party Services</h2>
+    <p>MomNote does not integrate any third-party analytics SDKs, advertising networks, social login, or tracking technologies. The only external service the app uses is Apple's iCloud, governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
 
-<h2>5. Children's Privacy</h2>
-<p>The App is intended for parents and caregivers to record information about their children. The App does not knowingly collect any information directly from children. All data entered into the App is entered by the parent or caregiver and stays on their device or in their personal iCloud account.</p>
+    <h2>5. Data You Export and Share</h2>
+    <p>From the Settings screen you can manually export your records as a <strong>PNG image</strong> (a weekly or monthly snapshot of the grid view) or as a <strong>JSON backup file</strong>. These exports are generated entirely on your device. The app never automatically uploads or transmits them. You decide where they go through the standard iOS share sheet (Messages, Mail, AirDrop, a file storage app, or any other destination). Once shared, those files are governed by the privacy practices of the destination platform.</p>
 
-<h2>6. Data Export and Deletion</h2>
-<p>You can export your data as a JSON file or delete all data at any time through the Settings screen in the App. Deleting the App from your device removes all locally stored data. To delete iCloud-synced data, sign into iCloud.com or your device's iCloud settings and remove MomNote data.</p>
+    <h2>6. Children's Data</h2>
+    <p>MomNote is designed for parents and caregivers to record information about their children, and is intended to be used by adults. We do not knowingly collect any data from children. Records about a child are stored only on your device and your private iCloud, and we have no access to this content.</p>
 
-<h2>7. Changes to This Policy</h2>
-<p>We may update this policy as the App evolves. Updates will be posted at the same URL with a new Last updated date.</p>
+    <h2>7. Your Rights</h2>
+    <p>Because we never receive your data, there is nothing for us to delete on your behalf. You can permanently remove all data by:</p>
+    <ul>
+      <li>Deleting MomNote from your device. This removes all locally stored data.</li>
+      <li>Disabling iCloud for MomNote in <em>Settings &rarr; Apple ID &rarr; iCloud</em>. This stops further syncing.</li>
+      <li>Deleting MomNote records directly from your iCloud account by managing app data in iOS Settings.</li>
+    </ul>
 
-<h2>8. Contact</h2>
-<p>If you have questions about this privacy policy, contact us at:</p>
-<p><strong>Email:</strong> <a href="mailto:lliu112@ucsc.edu">lliu112@ucsc.edu</a></p>
+    <h2>8. Changes to This Policy</h2>
+    <p>If we make material changes to this policy, the new version will appear on this page with an updated "Last updated" date. We may also include a notice in app release notes.</p>
 
-<hr>
+    <div class="lang-divider">中文版</div>
 
-<h1>隐私政策（简体中文）</h1>
-<p class="meta"><strong>最后更新：</strong> 2026 年 4 月 28 日</p>
+    <h2>1. 一款离线优先（Offline-First）的应用</h2>
+    <p>"宝个本"是一款离线优先的应用。<strong>我们没有任何服务器，应用也不会与任何服务器通信。</strong>无需注册账号或登录，所有核心功能在没有网络连接时都可正常使用。唯一可能产生的网络活动，是 Apple 在您的设备之间提供的 iCloud 同步——由 Apple 提供、使用您的私人 Apple 账户、完全由您控制。</p>
 
-<p>MomNote（本应用）是由 Li Liu 开发的宝宝日记应用。您的隐私对我们很重要。本政策说明本应用如何处理信息。</p>
+    <h2>2. 我们收集的数据</h2>
+    <p>没有。我们不收集任何个人信息、使用分析数据、崩溃报告、广告标识符或设备指纹。</p>
 
-<h2>1. 我们收集的信息</h2>
-<p><strong>我们不收集任何个人信息。</strong>本应用没有用户账号，无需登录，不会将任何数据传输至我们的服务器。我们没有任何后端服务器。</p>
+    <h2>3. 数据存放位置</h2>
+    <p>您输入到"宝个本"的每条记录（睡眠、喂奶、尿布、笔记、体重等）都保存在完全由您控制的位置：</p>
+    <ol>
+      <li><strong>本地</strong>：保存在您设备上由 iOS 管理的应用私有沙盒中。</li>
+      <li><strong>可选 iCloud 私人数据库</strong>：如果您启用了 iCloud，则会通过 Apple 的 CloudKit 同步。数据直接在您的设备和 Apple 服务器之间传输。我们在任何时候都不会看到、接收或处理这些数据。</li>
+    </ol>
 
-<h2>2. 存储在您设备上的数据</h2>
-<p>本应用使用 Apple 的 SwiftData 框架在您的设备上本地存储以下数据：</p>
-<ul>
-  <li>活动记录（喂奶、睡眠、尿布、生长、笔记）</li>
-  <li>您选择添加的笔记和心情标签</li>
-  <li>您选择记录的体重数据</li>
-  <li>应用偏好（睡眠目标、语言设置、引导状态）</li>
-</ul>
-<p>除非您启用 iCloud 同步，否则这些数据不会离开您的设备。</p>
+    <h2>4. 第三方服务</h2>
+    <p>"宝个本"不集成任何第三方分析 SDK、广告网络、社交登录或追踪技术。本应用使用的唯一外部服务是 Apple 的 iCloud，受 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>约束。</p>
 
-<h2>3. iCloud 同步（可选）</h2>
-<p>如果您在设备上登录了 iCloud，本应用可能会通过 Apple 的 CloudKit 服务在您的其他 Apple 设备之间同步数据。这些数据存储在<strong>您自己的 iCloud 账号</strong>中，由 Apple 加密，<strong>我们无法访问</strong>。我们没有任何服务器或数据库会接收您的数据。</p>
-<p>您可以随时在设备的 iCloud 设置中关闭同步。</p>
+    <h2>5. 数据导出与分享</h2>
+    <p>您可以在"设置"页面手动将记录导出为 <strong>PNG 图片</strong>（一周或一个月的网格视图快照）或 <strong>JSON 备份文件</strong>。所有导出均在您的设备本地生成，应用本身不会自动上传或传输任何文件。您通过 iOS 标准分享菜单（信息、邮件、AirDrop、文件存储应用或您选择的任意目的地）自行决定文件去向。一旦分享，这些文件即受目标平台的隐私实践约束。</p>
 
-<h2>4. 分析与追踪</h2>
-<p>本应用<strong>不包含任何分析 SDK、广告、追踪或第三方服务</strong>。除了 Apple 提供的 App Store 总体统计之外，我们无法知道有多少人使用本应用或他们在应用中做了什么。</p>
+    <h2>6. 儿童数据</h2>
+    <p>"宝个本"旨在供父母和看护者记录关于儿童的信息，应用本身面向成年人使用。我们不会有意收集任何来自儿童的数据。关于孩子的记录仅保存在您的设备和您的私人 iCloud 中，我们无法访问这些内容。</p>
 
-<h2>5. 儿童隐私</h2>
-<p>本应用面向家长和照护者，用于记录孩子的相关信息。本应用不会主动从儿童处收集任何信息。所有输入的数据均由家长或照护者输入，并保存在其设备或个人 iCloud 账号中。</p>
+    <h2>7. 您的权利</h2>
+    <p>由于我们从未接收您的数据，因此没有需要我们代为删除的内容。您可以通过以下方式永久删除所有数据：</p>
+    <ul>
+      <li>从设备删除"宝个本"。这将清除所有本地数据。</li>
+      <li>在 <em>设置 &rarr; Apple ID &rarr; iCloud</em> 中关闭"宝个本"的 iCloud 同步。</li>
+      <li>通过 iOS 设置直接管理并删除 iCloud 中的"宝个本"数据。</li>
+    </ul>
 
-<h2>6. 数据导出与删除</h2>
-<p>您可以随时通过应用内的设置界面将数据导出为 JSON 文件或删除所有数据。从设备上删除本应用即可清除所有本地存储的数据。如需删除 iCloud 同步的数据，请在 iCloud.com 或设备的 iCloud 设置中删除 MomNote 的数据。</p>
+    <h2>8. 政策变更</h2>
+    <p>如果我们对本政策做出重大修改，新版本将以更新的"最后更新"日期显示在此页面。我们也可能在应用更新说明中加以说明。</p>
 
-<h2>7. 政策变更</h2>
-<p>随着应用的迭代，我们可能会更新本政策。更新版本将在同一网址发布，并标注新的最后更新日期。</p>
+    <p class="contact">Questions / 有疑问？ <a href="mailto:liulileolee@gmail.com">liulileolee@gmail.com</a></p>
 
-<h2>8. 联系方式</h2>
-<p>如对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
-<p><strong>邮箱：</strong> <a href="mailto:lliu112@ucsc.edu">lliu112@ucsc.edu</a></p>
+    <footer>
+      &copy; 2026 Li Liu &middot; Last updated April 28, 2026 &middot; 最后更新 2026.04.28<br>
+      MomNote / 宝个本 is an independent app not affiliated with Apple Inc.
+    </footer>
 
+  </div>
 </body>
 </html>
